@@ -710,10 +710,7 @@ if st.session_state['view'] == 'welcome':
     # Header with logo
     col_logo, col_header = st.columns([0.15, 0.85])
     with col_logo:
-        try:
-            st.image('mewar logo.jpg', width=50)
-        except:
-            st.markdown('📚')
+        st.markdown('📚')
     with col_header:
         st.markdown("""
         <div class="welcome-container">
@@ -759,10 +756,7 @@ elif st.session_state['view'] == 'chat':
     # Header with logo
     col_logo, col_header = st.columns([0.15, 0.85])
     with col_logo:
-        try:
-            st.image('mewar logo.jpg', width=50)
-        except:
-            st.markdown('📚')
+        st.markdown('📚')
     with col_header:
         st.markdown("""
         <div class="main-header">
