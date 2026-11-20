@@ -10,6 +10,12 @@ Production-ready conversational AI system for academic libraries powered by Retr
 - Reference desk services
 - General library inquiries
 
+## Screenshots
+
+| Login Screen | Dashboard |
+|:---:|:---:|
+| ![Login Screen](docs/images/login-screen.png) | ![Dashboard](docs/images/dashboard.png) |
+
 ## Features
 
 ✅ **Knowledge Grounding**: All answers sourced from official library documents and policies  
